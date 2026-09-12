@@ -1,5 +1,7 @@
 # Interactive Related Posts
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/gauravtiwari)
+
 **Intelligently designed Interactive Related Posts plugin for WordPress with shortcode and Gutenberg Block support.**
 
 Display related posts anywhere on your WordPress site with multiple beautiful layouts, manual post selection, and flexible customization options.
@@ -304,3 +306,11 @@ WP Gaurav - [GitHub](https://github.com/wpgaurav)
 
 For issues, questions, or contributions, please visit:
 https://github.com/wpgaurav/interactive-related-posts/issues
+
+Interactive Related Posts is free and open source, and it gives you 6 layouts for hand-picked or recent posts through a shortcode or a Gutenberg block. Each layout is its own template file, so your theme can override any of them.
+
+If one shortcode put hand-picked related posts right inside your article, you can buy me a coffee.
+
+<a href="https://buymeacoffee.com/gauravtiwari"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
+
+Along with a star, a bug report at the issues link above helps most when it includes your WordPress and PHP versions, your theme and the shortcode or block settings you used.
